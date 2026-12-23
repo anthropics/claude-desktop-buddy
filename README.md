@@ -170,3 +170,6 @@ tools/           — generators and converters
 The BLE API is only available when the desktop apps are in developer mode
 (**Help → Troubleshooting → Enable Developer Mode**). It's intended for
 makers and developers and isn't an officially supported product feature.
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-M1 -->
